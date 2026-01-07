@@ -1,0 +1,139 @@
+
+nav .btn{
+justify-content: center;
+align-items: center;
+padding: 15px 30px 15px 30px;
+box-sizing: border-box;
+border: 1px solid rgba(0, 106, 80, 1);
+border-radius: 8px;
+color:green;
+}
+nav{
+  
+background: rgba(245, 245, 245, 1);
+width: auto;
+height: auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 24px 160px 24px 160px;
+}
+
+main .btn2{
+   background-color: green;
+   color: white;
+   border-radius: 5px;
+   justify-content: center;
+align-items: center;
+padding: 15px 30px 15px 30px;
+}
+
+main .div1{
+   display: block;
+   font-display:auto;
+   font-size: larger;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+main .div2{
+   display: flex;
+   
+   background-color: lightgreen;
+   width: 1000px;
+height: 490px;
+margin :20px;
+padding:60px 20px 60px 20px;
+border-radius: 10px;
+
+}
+main .div3{
+   display: flex;
+   justify-content: center;
+}
+
+main .div12{
+   display: block;
+   padding: 30px;
+   border:2px solid lightgrey;
+   border-radius: 8px;
+   box-sizing: border-box;
+   width:220px;
+
+}
+main .div11{
+   display: flex;
+  justify-content: space-between;
+  gap:20px;
+}
+
+
+main .sec1{
+    width: 1000px;
+    height: 490px;
+    margin: 0 auto;  
+}
+
+main .div45{
+   display: block;
+   background-color: lightskyblue;
+   padding: 30px;
+   border-radius: 8px;
+   box-sizing: border-box;
+   width:300px;
+
+}
+main .div46{
+   background-color: lightgreen;
+    display: block;
+   padding: 30px;
+   border-radius: 8px;
+   box-sizing: border-box;
+   width:300px;
+   
+
+}
+main .div47{
+   background-color: lightyellow;
+    display: block;
+   padding: 30px;
+   border-radius: 8px;
+   box-sizing: border-box;
+   width:300px;
+
+}
+main .div32{
+display: flex;
+  justify-content: space-between;
+  gap:20px;
+}
+
+main .div89{
+    width: 1000px;
+    height: 490px;
+    margin: 0 auto; 
+}
+
+main .btn3{
+   background-color: lightsalmon;
+   color: white;
+   border-radius: 5px;
+   justify-content: center;
+align-items: center;
+padding: 15px 30px 15px 30px;
+}
+main .btn1{
+   background-color: lightskyblue;
+   color: white;
+   border-radius: 5px;
+   justify-content: center;
+align-items: center;
+padding: 15px 30px 15px 30px;
+}
+main .btn4{
+   background-color: pink;
+   color: white;
+   border-radius: 5px;
+   justify-content: center;
+align-items: center;
+padding: 15px 30px 15px 30px;
+}
